@@ -1,0 +1,17 @@
+paper_table,split,method,baseline,n_paired,J_wins,J_ties,J_losses,J_change_pct,Q1_change_pct,Q2_change_pct,Ju_change_pct,J_p_holm8
+7B,geometry,eoh_2024,fixed_quadratic,15,10,5,0,-39.35,-8.07,-65.34,-2.81,0.0405
+7B,geometry,eoh_2024,minimum_effort,14,10,4,0,-84.21,-94.21,-71.80,+37.36,0.0405
+7B,geometry,eoh_2024,de_role,14,10,4,0,-38.05,-37.61,-38.16,+28.63,0.0405
+7B,geometry,eoh_2024,rs_role,14,10,4,0,-42.21,-49.76,-39.90,+29.94,0.0405
+7B,geometry,eoh_2024,de_fixed,15,4,5,6,-0.65,+25.33,-31.81,-10.53,1.0000
+7B,geometry,eoh_2024,rs_fixed,15,5,5,5,+7.26,+78.95,-43.05,-17.95,1.0000
+7B,geometry,eoh_2024,manual_dynamic_d,15,10,5,0,-63.02,-58.66,-69.99,+28.78,0.0405
+7B,geometry,eoh_2024,a4_scp,13,10,2,1,-57.16,+31.74,-94.33,-30.57,0.1611
+S4B,robustness,eoh_2024,fixed_quadratic,14,10,4,0,-58.75,-46.58,-60.32,-3.31,0.0405
+S4B,robustness,eoh_2024,minimum_effort,13,8,4,1,-75.54,-92.67,-53.66,+37.49,0.0820
+S4B,robustness,eoh_2024,de_role,14,7,5,2,-28.73,-25.56,-29.26,+28.86,0.5469
+S4B,robustness,eoh_2024,rs_role,14,6,5,3,-25.94,-6.44,-28.53,+30.33,0.5469
+S4B,robustness,eoh_2024,de_fixed,15,6,6,3,-4.56,+20.83,-29.15,-10.63,0.7485
+S4B,robustness,eoh_2024,rs_fixed,15,5,5,5,-3.86,+71.47,-44.28,-18.10,0.7485
+S4B,robustness,eoh_2024,manual_dynamic_d,15,10,4,1,-55.14,-59.51,-45.40,+28.88,0.0820
+S4B,robustness,eoh_2024,a4_scp,12,7,4,1,-76.66,-28.18,-89.70,-11.00,0.5469
